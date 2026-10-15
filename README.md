@@ -1,9 +1,5 @@
-```plaintext
->>> python train_ronaldo.py
+# Simen Bihaug-Frøyland
 
-[Epoch 1/3] 🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜ Loss: 7.4321 | Accuracy: 21.3%
-[Epoch 2/3] 🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜ Loss: 3.2314 | Accuracy: 72.9% 
-[Epoch 3/3] 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 Loss: 0.8231 | Accuracy: 95.6%
+AI engineering student interested in LLM agents, generative models, and creative applications of AI.
 
-Training Complete! Achieved 100% GOAT Status.
-Cristiano Ronaldo says: **SIUUU!**
+Building open-source projects at [Artificial Realities](https://github.com/artificial-realities).
